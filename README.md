@@ -8,7 +8,7 @@
 
 ## 用自然语言触发
 
-需要什么，直接说。以下是你可能会说的——每个说法对应一个模块。
+需要什么，直接说。如果不想在本地配置技能目录或 API Key，也可以[在浏览器里直接试用各创作模块](https://socialistic.ai/zh/skill/distilled-novel-toolbox-0de816?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)，贴一段章节或人物设定就能跑。以下是你可能会说的——每个说法对应一个模块。
 
 ### 🛡️ 反AI检测 · novel-anti-detection [v2.0]
 
